@@ -26,3 +26,6 @@ experiments/MINE/faiss-scikit/scikit-learn
 experiments/MINE/faiss-scikit/*.zip
 mlruns/
 examples/wikipedia/
+# Local
+.claude/
+revision_kg-gen-es/
